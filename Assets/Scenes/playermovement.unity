@@ -144,7 +144,7 @@ Transform:
   m_GameObject: {fileID: 216951283}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.3, z: 0}
+  m_LocalPosition: {x: 0, y: 0.67, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -747,6 +747,7 @@ GameObject:
   - component: {fileID: 919743167}
   - component: {fileID: 919743170}
   - component: {fileID: 919743169}
+  - component: {fileID: 919743171}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -763,7 +764,7 @@ Transform:
   m_GameObject: {fileID: 919743166}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.97708, y: 0.21604, z: -1.97708}
+  m_LocalPosition: {x: -1.97708, y: 1.58, z: -1.97708}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -814,6 +815,23 @@ CharacterController:
   m_SkinWidth: 0.08
   m_MinMoveDistance: 0.001
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &919743171
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 919743166}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d034ad1e75362c46a4d520c207fd2a7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HeadBobScript
+  enable: 1
+  amplitude: 0.0015
+  frequency: 10
+  camera: {fileID: 1919506238}
+  cameraHolder: {fileID: 1147670298}
 --- !u!1 &929095994
 GameObject:
   m_ObjectHideFlags: 0
@@ -2082,7 +2100,7 @@ Transform:
   m_GameObject: {fileID: 2003629162}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.3086301, y: 0.7439597, z: -0.3086301}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
